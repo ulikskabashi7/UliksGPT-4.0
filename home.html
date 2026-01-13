@@ -1,0 +1,39 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UliksGPT</title>
+    <script src="script.js" defer></script>
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href = "istock-photo.jpg" type="image/x-icon">
+</head>
+
+<body>
+
+<div class="preset-buttons">
+     <button>Try these questions!</button>
+    <button onclick="sendPresetMessage('Tell me a joke')">Tell me a joke</button>
+    <button onclick="sendPresetMessage('Hello')">Hello</button>
+    <button onclick="sendPresetMessage('How are you?')">How are you?</button>
+    <button onclick="sendPresetMessage('What is your name?')">What is your name?</button>
+</div>
+    <div class="chat-container">
+        <div class="chat-header">
+            <h1>UliksGPT</h1>
+            <img src="istock-photo.jpg" alt="UliksGPT Logo">
+        </div>
+        <div class="chat-messages" id="chatMessages">
+            
+        </div>
+        <div class="chat-input-area">
+            <input type="text" id="userInput" placeholder="Type your message...">
+            <button onclick="sendMessage()">Send</button> 
+            <button onclick="location.reload()" class="refresh-btn">Refresh</button>
+        </div>
+    </div>
+
+    
+</body>
+</html>
